@@ -9,6 +9,7 @@ Our team member: 이명우, 최두혁, 정은이, 이소은
 4. Get a quick look at the required courses.
 5. GAP calculator.
 6. Decide the date when all students can take the test.
+
 **Features**
 1. You can get information about graduation requirements scattered here and there at a glance.
 2. You will be able to get tips on professors so that you can choose a lecture that suits you better.
