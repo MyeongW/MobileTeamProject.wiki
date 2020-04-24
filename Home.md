@@ -1,5 +1,5 @@
 Our program name: SWAG(SoftWAre Graduation)
-Our team member: 이명우, 최두혁, 정은이, 이소은
+Our team member: 이명우, 최두혁, 정윤이, 이소은
 
 # SWAG
 **Contents**
