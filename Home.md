@@ -1,7 +1,7 @@
-Our program name: SWAG(SoftWAre Graduation)
+Our program name: 아 맞다! 우산(Oh my Umbrella!)
 Our team member: 이명우, 최두혁, 정윤이, 이소은
 
-# SWAG
+# 아 맞다! 우산
 **Contents**
 1. Graduation requirement list.
 2. Graduation requirements by grade.
