@@ -1,4 +1,5 @@
 Our program name: 아 맞다! 우산(Oh my Umbrella!)
+
 Our team member: 이명우, 최두혁, 정윤이, 이소은
 
 # 아 맞다! 우산
