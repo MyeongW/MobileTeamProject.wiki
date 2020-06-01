@@ -8,20 +8,21 @@ Our team member: 이명우, 최두혁, 정윤이, 이소은
 Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
 
 **Contents**
-1. Graduation requirement list.
-2. Graduation requirements by grade.
-3. Tips for each professor.
-4. Get a quick look at the required courses.
-5. GAP calculator.
-6. Decide the date when all students can take the test.
+1. It tells the probability of rainfall.
+(강우 확률을 알려준다.)
+2.If there is a high probability of rain, let them know so they can take an umbrella.
+(강우 확률이 높다면 우산을 챙길 수 있도록 알려준다.)
+3.If there is no umbrella, it tells you where to sell the nearby umbrella. 
+(만일 우산이 없을 시 근처의 우산을 파는 곳을 알려준다.)
+4.It informs not only the rainfall probability of the current location, but also the rainfall probability of the destination.
+(현재 위치의 강우 확률 뿐만 아니라 도착지의 강우 확률도 알려준다.)
 
 **Features**
-1. You can get information about graduation requirements scattered here and there at a glance.
-2. You will be able to get tips on professors so that you can choose a lecture that suits you better.
-3. Determine by checklist what are the remaining graduation requirements.
-4. Less burden by reducing capacity.
-5. To provide a variety of information and help decide on one’s career path after graduation.
-
-
+1. Knowing the probability of rainfall, you can take your umbrella before you go out.
+(강우 확률을 알게 되어 외출하기 전 우산을 챙겨갈 수 있다.)
+2. Since you can know the probability of rainfall depending on the destination, you may not leave an umbrella because it is not raining at your current location.
+(본인 도착지에 따른 강우 확률을 알수 있기 때문에 현재 위치에서 비가 안온다고 우산을 두고 나오지 않을 수 있다.)
+3.If you leave your umbrella and it rains, you can see where to sell the nearby umbrellas.
+(우산을 두고 나왔는데 비가 오면 근처 우산을 파는 장소를 알 수 있다.)
 
 
