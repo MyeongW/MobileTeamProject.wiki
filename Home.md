@@ -24,5 +24,7 @@ Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
 (본인 도착지에 따른 강우 확률을 알수 있기 때문에 현재 위치에서 비가 안온다고 우산을 두고 나오지 않을 수 있다.)
 3.If you leave your umbrella and it rains, you can see where to sell the nearby umbrellas.
 (우산을 두고 나왔는데 비가 오면 근처 우산을 파는 장소를 알 수 있다.)
+4. Notify them so that they can carry their umbrellas without forgetting them.
+(비 알람을 통해 우산을 잊지 않고 챙길 수 있도록 한다.)
 
 
