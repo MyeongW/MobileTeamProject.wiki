@@ -4,6 +4,7 @@ Our team member: 이명우, 최두혁, 정윤이, 이소은
 
 # 아 맞다! 우산
 **Meeting** 
+
 Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
 
 **Contents**
