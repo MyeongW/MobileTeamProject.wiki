@@ -1,4 +1,4 @@
-**Oh my Umbrella! 
+**Oh My Umbrella! 
 
 4/26 ~ 30 Re-selection of Topic & flesh out Idea (o)
 
