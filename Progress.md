@@ -1,4 +1,4 @@
-4/26~30 Re-selection of Topic & flesh out Idea (o)
+4/26 ~ 30 Re-selection of Topic & flesh out Idea (o)
 
 5/1 ~ 3 Entire design (o)
 
