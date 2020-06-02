@@ -1,4 +1,4 @@
-**Oh My Umbrella! 
+**아 맞다! 우산! (Oh My Umbrella!) 
 
 4/26 ~ 30 Re-selection of Topic & flesh out Idea (o)
 
