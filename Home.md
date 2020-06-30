@@ -1,16 +1,15 @@
-## 1.program name
+## 1.Program Name
 아 맞다! 우산(Oh my Umbrella!)
 
 ## 2. Team member information
 Student_ID|Name
 ----|----
-201800000|Lee SoEun
+201835491|Lee SoEun
 201835485|Lee MyeongWoo
 201835524|Jeong YunI
 201835526|Choi DuHyeok
 
-
-# 아 맞다! 우산
+## 아 맞다! 우산
 **Meeting** 
 
 Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
