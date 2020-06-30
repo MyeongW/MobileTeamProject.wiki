@@ -1,6 +1,13 @@
-Our program name: 아 맞다! 우산(Oh my Umbrella!)
+## 1.program name
+아 맞다! 우산(Oh my Umbrella!)
 
-Our team member: 이명우, 최두혁, 정윤이, 이소은
+## 2. Team member information
+Student_ID|Name
+----|----
+201800000|Lee SoEun
+201835485|Lee MyeongWoo
+201835524|Jeong YunI
+201835526|Choi DuHyeok
 
 
 # 아 맞다! 우산
