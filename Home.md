@@ -9,13 +9,13 @@ Student_ID|Name
 201835524|Jeong YunI
 201835526|Choi DuHyeok
 
-## 아 맞다! 우산
+## 3. 아 맞다! 우산
 **Meeting** 
 
 Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
 
 
-**Contents**
+## 4. Contents
 1. It tells the probability of rainfall.
 
 (강우 확률을 알려준다.)
@@ -33,7 +33,7 @@ Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
 (현재 위치의 강우 확률 뿐만 아니라 도착지의 강우 확률도 알려준다.)
 
 
-**Features**
+## 5.Features
 1. Knowing the probability of rainfall, you can take your umbrella before you go out.
 
 (강우 확률을 알게 되어 외출하기 전 우산을 챙겨갈 수 있다.)
