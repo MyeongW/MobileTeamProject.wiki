@@ -14,29 +14,45 @@ Student_ID|Name
 
 Meetings are held every Sunday night. Weekly Feedback and Plan Next Week
 
-## 4. Key Features
-The app will show the weather based on the user’s current location! 
 
-Check if it rains where you go and take an umbrella with you in advance!
+
+**Motivation**
+
+We are often embarrassed by the sudden rain on the day we don't have an umbrella.
+
+In fact, we often see cases like this around us, and most likely you've experienced it yourself.
+
+It would be nice to give a reminder to take an umbrella on a rainy day, before going to school or before going to work or before going out.
+
+
+
+## 4. Key Features
+The app will show the weather based on the user’s current location. 
+
+Check if it rains where you go and take an umbrella with you in advance.
 
 Even if you forgot your umbrella, find the nearest convenience store 
 
-from your current location and buy it quickly and minimize the damage of rain!
+from your current location and buy it quickly and minimize the damage of rain.
 
 ## 5. Contents
-1. It tells the probability of rainfall.
+
+###  Home 
+It provides the hourly precipitation probability and humidity at the current location.
 
 
-2.If there is a high probability of rain, let them know so they can take an umbrella.
+### Rain? 
+By searching for a destination, you can determine the weather condition of the destination.
 
 
-3.If there is no umbrella, it tells you where to sell the nearby umbrella. 
+### Alarm
+Enter the date and time so that the alarm sounds at the desired time.
 
 
-4.It informs not only the rainfall probability of the current location, but also the rainfall probability of the destination.
+### Umbrella
+Search for convenience stores near the current location and mark them with markers.
 
 
-
-
-
+### Setting
+You can set the notification status and submit a description of the usage and complaints by email.
 
