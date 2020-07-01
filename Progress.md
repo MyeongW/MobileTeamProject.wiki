@@ -21,3 +21,5 @@ _**아 맞다! 우산 (Oh My Umbrella!)**_
 6/26 ~ 7/1 Error detection & Final PPT
 
 **7/3 Final Term Project Presentation**
+
+-----------------------------------------
