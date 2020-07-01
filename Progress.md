@@ -15,7 +15,7 @@ _**아 맞다! 우산 (Oh My Umbrella!)**_
 **6/3 Term Project Progress Report** 
 
 -----------------------------------------
-6/4 ~ 25 Remaining contents
+6/4 ~ 25 Remaining contents (△)
         (6/14 ~16 Interim inspection & Testing)
 
 6/26 ~ 7/1 Error detection & Final PPT
