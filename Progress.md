@@ -23,3 +23,6 @@ _**아 맞다! 우산 (Oh My Umbrella!)**_
 **7/3 Final Term Project Presentation**
 
 -----------------------------------------
+
+
+// The current alarm and notification function is not applied.
